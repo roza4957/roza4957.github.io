@@ -1,14 +1,9 @@
 {
   "images": [
     {
-      "src": "/images/announcement/podcast.jpg",
-      "alt": "Podcast",
-      "link": "https://www.youtube.com/@omu_kun/podcasts"
-    },
-    {
-      "src": "/images/announcement/omuartclub.jpg",
-      "alt": "OmuArtClub",
-      "link": "https://youtube.com/playlist?list=PL72gxi8zz2fnYvzxegfZV4FM4QdUqZaCd"
+      "src": "/images/announcement/DangoCubed.webp",
+      "alt": "DangoCubed",
+      "link": "https://dango-cubed.com"
     }
   ]
 }
