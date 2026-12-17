@@ -1,7 +1,7 @@
 window.translationChunks = window.translationChunks || {};
 window.translationChunks.jp = {
   social_video: "配信/ポッドキャスト",
-  social_gallery: "ギャラリー",
+  social_gallery: "成人向け作品",
   social_community: "コミュニティ",
   tag_line: "Omuって呼んでください！<br>"
     + "台湾在住のフリーランスイラストレーターです🧋<br>"
@@ -194,8 +194,7 @@ window.translationChunks.jp = {
   popup_instagram_message: "Instagram は他の主流SNSと同様、作品を大きくトリミング/修正したものしか投稿できませんが、ぜひフォローしてください！",
   popup_facebook_message: "Facebook は他の主流SNSと同様、作品を大きくトリミング/修正したものしか投稿できませんが、ぜひフォローしてください！",
   popup_threads_message: "Threads は他の主流SNSと同様、作品を大きくトリミング/修正したものしか投稿できませんが、ぜひフォローしてください！",
-  popup_misskey_message: "Misskey.io は日本のクリエイター向けサイトで、モザイク付きのNSFW作品を投稿できます。フォローには連合アカウント（Pawoo、Baraag など）が必要です。",
-  popup_baraag_message: "Baraag はNSFWクリエイター向けサイトで、無修正のNSFW作品を投稿できます。フォローには連合アカウント（Pawoo、Misskey.io など）が必要です。",
+  popup_misskey_message: "Misskey.io は日本のクリエイター向けサイトで、モザイク付きのNSFW作品を投稿できます。フォローには連合アカウント（Pawoo、Misskey.art など）が必要です。",
   popup_twitch_message: "Twitch は作業配信や企画/イベントなどを配信する場所です！",
   popup_youtube_message: "YouTube はポッドキャスト、ゲーム、作画、音楽など色々なコンテンツを投稿しています！",
   popup_spotify_message: "Spotify ではポッドキャストのエピソードを聴けます！",
@@ -203,10 +202,10 @@ window.translationChunks.jp = {
   popup_discord_message: "Discord サーバーはファンの皆さんと一番交流している場所です！ぜひ参加してください！",
   popup_rocketchat_message: "Rocket.Chat はNSFWチャットと支援者認証用の自前サーバーです（無修正作品用）。",
   popup_pixiv_message: "Pixiv では新旧のモザイク作品を投稿しています！",
-  popup_fanbox_message: "FANBOX はメインの支援プラットフォームです！支援者になると無修正版が見られます！",
-  popup_fantia_message: "Fantia はFANBOXの代替プラットフォームです。支払いに問題がある場合に利用できますが、最新作はモザイク版のみです。",
+  popup_fanbox_message: "FANBOXは私のもう一つの支援プラットフォームです！会員登録して支援者専用チャンネルに参加すれば、無修正バージョンの作品を入手できます！",
+  popup_fantia_message: "FantiaはCxCとFANBOXの代替プラットフォームで、他のサイトで支払い問題がある場合に利用できます。ただし、最新作品のモザイク（打码）バージョンしか見られません。",
   popup_booth_message: "BOOTH は同人誌のデジタル版と VRChat モデルを販売している場所です！",
-  popup_cxc_message: "CxC は無修正版の同人誌デジタル版を販売している場所です！",
+  popup_cxc_message: "CxCは私の主な支援およびデジタルコンテンツ販売プラットフォームです！サイトで直接、無修正版の作品と本（同人誌）を購入できます～",
   popup_shop_message: "こちらは台湾へのみ発送している公式ショップです！常時オープンではないので、開いていない場合はまた後で来てください！",
   popup_pillow_message: "Cuddly Octopus と提携してSFW/NSFWの抱き枕を販売しています。NSFW版はサポートへメールでお問い合わせください！",
   link_booth: "BOOTH（デジタル商品）",

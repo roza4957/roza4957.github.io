@@ -1,7 +1,7 @@
 window.translationChunks = window.translationChunks || {};
 window.translationChunks.en = {
   social_video: "Streaming/Podcast",
-  social_gallery: "Gallery",
+  social_gallery: "NSFW Artwork",
   social_community: "Community",
   tag_line: "You can call me Omu!<br>"
     + "I'm a freelance artist based in Taiwan🧋<br>"
@@ -194,8 +194,7 @@ window.translationChunks.en = {
   popup_instagram_message: "Instagram, like most mainstream social media, only allows me to post heavily censored/cropped artwork, but feel free to follow me!",
   popup_facebook_message: "Facebook, like most mainstream social media, only allows me to post heavily censored/cropped artwork, but feel free to follow me!",
   popup_threads_message: "Threads, like most mainstream social media, only allows me to post heavily censored/cropped artwork, but feel free to follow me!",
-  popup_misskey_message: "Misskey.io is a Japanese, artist-focused site that allows censored NSFW artwork. You'll need a federation account (Pawoo, Baraag, etc.) to follow me.",
-  popup_baraag_message: "Baraag is an NSFW artist-focused site that allows uncensored NSFW artwork. You'll need a federation account (Pawoo, Misskey.io, etc.) to follow me.",
+  popup_misskey_message: "Misskey.io is a Japanese, artist-focused site that allows censored NSFW artwork. You'll need a federation account (Pawoo, Misskey.art, etc.) to follow me.",
   popup_twitch_message: "Twitch, where I stream my drawing process and various other projects/events!",
   popup_youtube_message: "YouTube is where I host podcasts, gaming, drawing, music, and countless other stuff!",
   popup_spotify_message: "Spotify is where you can find my podcast episodes!",
@@ -203,10 +202,10 @@ window.translationChunks.en = {
   popup_discord_message: "My Discord server is where I chat/interact with fans the most! Come join us!",
   popup_rocketchat_message: "Rocket.Chat is my self-hosted server for NSFW chat and supporter verification (for uncensored works).",
   popup_pixiv_message: "Pixiv is where I post new and old censored works!",
-  popup_fanbox_message: "FANBOX is my main supporting platform! You can get uncensored versions of my work by joining my supporter channel!",
-  popup_fantia_message: "Fantia is an alternative to FANBOX if you have issues paying on the other. You only get censored versions of my newest works, though.",
+  popup_fanbox_message: "FANBOX is secondary supporting platform! You can get uncensored versions of my work by joining my supporter channel!",
+  popup_fantia_message: "Fantia is an alternative to CxC and FANBOX if you have issues paying on any other sites. You only get censored versions of my works, though.",
   popup_booth_message: "BOOTH is where I sell the digital version of my doujinshi and VRChat models!",
-  popup_cxc_message: "CxC is where I sell the digital and uncensored version of my doujinshi!",
+  popup_cxc_message: "CxC is my main supporting and digital content platform! You can get all my uncensored works and doujinshi directly on the site!",
   popup_shop_message: "You can find my official shop (ships to Taiwan only) here! The shop isn't always open, so come back later if it's not!",
   popup_pillow_message: "I partnered with Cuddly Octopus to sell SFW & NSFW dakimakura (body pillows). You'll need to contact their support email for the NSFW versions!",
   link_booth: "Booth (Digital)",

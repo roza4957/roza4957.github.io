@@ -1,7 +1,7 @@
 window.translationChunks = window.translationChunks || {};
 window.translationChunks.kr = {
   social_video: "스트리밍/팟캐스트",
-  social_gallery: "갤러리",
+  social_gallery: "성인용 콘텐츠",
   social_community: "커뮤니티",
   tag_line: "저를 Omu라고 불러주세요!<br>"
     + "대만에 거주하는 프리랜서 아티스트입니다🧋<br>"
@@ -194,8 +194,7 @@ window.translationChunks.kr = {
   popup_instagram_message: "Instagram은 대부분의 주류 SNS와 마찬가지로 강한 검열/크롭된 작품만 업로드할 수 있지만, 그래도 팔로우해 주세요!",
   popup_facebook_message: "Facebook은 대부분의 주류 SNS와 마찬가지로 강한 검열/크롭된 작품만 업로드할 수 있지만, 그래도 팔로우해 주세요!",
   popup_threads_message: "Threads는 대부분의 주류 SNS와 마찬가지로 강한 검열/크롭된 작품만 업로드할 수 있지만, 그래도 팔로우해 주세요!",
-  popup_misskey_message: "Misskey.io는 일본의 아티스트 중심 사이트로, 검열된 NSFW 작품을 게시할 수 있습니다. 팔로우하려면 연합 계정(Pawoo, Baraag 등)이 필요합니다.",
-  popup_baraag_message: "Baraag는 NSFW 아티스트 중심 사이트로, 검열 없는 NSFW 작품을 게시할 수 있습니다. 팔로우하려면 연합 계정(Pawoo, Misskey.io 등)이 필요합니다.",
+  popup_misskey_message: "Misskey.io는 일본의 아티스트 중심 사이트로, 검열된 NSFW 작품을 게시할 수 있습니다. 팔로우하려면 연합 계정(Pawoo, Misskey.art 등)이 필요합니다.",
   popup_twitch_message: "Twitch는 제 드로잉 과정과 다양한 프로젝트/이벤트를 스트리밍하는 곳입니다!",
   popup_youtube_message: "YouTube는 팟캐스트, 게임, 드로잉, 음악 등 다양한 콘텐츠를 하는 곳입니다!",
   popup_spotify_message: "Spotify에서 제 팟캐스트 에피소드를 들을 수 있어요!",
@@ -203,10 +202,10 @@ window.translationChunks.kr = {
   popup_discord_message: "제 Discord 서버는 팬들과 가장 많이 소통하는 곳이에요! 함께해 주세요!",
   popup_rocketchat_message: "Rocket.Chat은 NSFW 채팅과 후원자 인증(무검열 작품)을 위한 자가 호스팅 서버입니다.",
   popup_pixiv_message: "Pixiv는 새 작품과 예전 작품(검열본)을 올리는 곳입니다!",
-  popup_fanbox_message: "FANBOX는 제 메인 후원 플랫폼입니다! 후원하면 무검열 버전을 볼 수 있어요!",
-  popup_fantia_message: "Fantia는 FANBOX의 대안 플랫폼입니다. 결제에 문제가 있으면 사용해 보세요. 다만 최신 작품은 검열본만 제공합니다.",
+  popup_fanbox_message: "FANBOX는 저의 또 다른 후원 플랫폼입니다! 멤버십을 구독하고 후원자 전용 채널에 참여하면 무수정 버전 작품을 받으실 수 있습니다！",
+  popup_fantia_message: "Fantia는 CxC와 FANBOX의 대체 플랫폼으로, 다른 사이트에서 결제 문제가 있을 때 사용할 수 있습니다. 다만 최신 작품의 모자이크(검열) 버전만 볼 수 있습니다.",
   popup_booth_message: "BOOTH에서는 동인지 디지털 버전과 VRChat 모델을 판매하고 있어요!",
-  popup_cxc_message: "CxC에서는 무수정 동인지 디지털 버전을 판매하고 있어요!",
+  popup_cxc_message: "CxC는 저의 주요 후원 및 디지털 콘텐츠 판매 플랫폼입니다! 웹사이트에서 직접 무수정 버전 작품과 본본(동인지)을 구매하실 수 있습니다～",
   popup_shop_message: "여기서 대만에만 배송하는 공식 온라인 샵을 확인할 수 있어요! 샵은 항상 열려 있지 않으니, 닫혀 있다면 나중에 다시 와 주세요!",
   popup_pillow_message: "Cuddly Octopus와 협력하여 SFW/NSFW 다키마쿠라(바디필로우)를 판매합니다. NSFW 버전은 그들의 고객지원 메일로 문의해 주세요!",
   link_booth: "BOOTH (디지털 상품)",

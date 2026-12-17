@@ -1,7 +1,7 @@
 window.translationChunks = window.translationChunks || {};
 window.translationChunks.cn = {
   social_video: "直播/播客",
-  social_gallery: "作品集",
+  social_gallery: "R-18 作品",
   social_community: "社区",
   tag_line: "你可以叫我黑轮！<br>"
     + "我是居住在台湾的自由职业插画师🧋<br>"
@@ -194,8 +194,7 @@ window.translationChunks.cn = {
   popup_instagram_message: "Instagram 和大多数主流社交平台一样，只允许我发布大量裁切/打码的作品，但欢迎关注我！",
   popup_facebook_message: "Facebook 和大多数主流社交平台一样，只允许我发布大量裁切/打码的作品，但欢迎关注我！",
   popup_threads_message: "Threads 和大多数主流社交平台一样，只允许我发布大量裁切/打码的作品，但欢迎关注我！",
-  popup_misskey_message: "Misskey.io 是一个日本的、以创作者为主的平台，可发布打码的 NSFW 作品。你需要联邦账号（Pawoo、Baraag 等）才能关注我。",
-  popup_baraag_message: "Baraag 是以 NSFW 创作者为主的平台，可发布未打码的 NSFW 作品。你需要联邦账号（Pawoo、Misskey.io 等）才能关注我。",
+  popup_misskey_message: "Misskey.io 是一个日本的、以创作者为主的平台，可发布打码的 NSFW 作品。你需要联邦账号（Pawoo、Misskey.art 等）才能关注我。",
   popup_twitch_message: "Twitch 是我直播绘图过程与各种企划/活动的地方！",
   popup_youtube_message: "YouTube 是我做播客、游戏、绘图、音乐以及各种内容的地方！",
   popup_spotify_message: "Spotify 是你可以收听我的播客的地方！",
@@ -203,10 +202,10 @@ window.translationChunks.cn = {
   popup_discord_message: "我的 Discord 服务器是我最常与粉丝聊天互动的地方！欢迎加入！",
   popup_rocketchat_message: "Rocket.Chat 是我自建的 NSFW 聊天与支持者验证服务器（未打码作品）。",
   popup_pixiv_message: "Pixiv 是我发布新旧打码作品的地方！",
-  popup_fanbox_message: "FANBOX 是我主要的支持平台！加入即可获得未打码版本作品！",
-  popup_fantia_message: "Fantia 是 FANBOX 的替代平台，如果你在付款上有问题可以使用。不过只能看到最新作品的打码版本。",
+  popup_fanbox_message: "FANBOX 是我的另一个赞助平台！订阅会员并加入赞助者专属频道即可获取无码版本作品！",
+  popup_fantia_message: "Fantia 是 CxC 和 FANBOX 的替代平台，如果你在其他平台付款上有问题可以使用。不过只能看到最新作品的打码版本。",
   popup_booth_message: "BOOTH 是我售卖同人志数字版和 VRChat 模型的地方！",
-  popup_cxc_message: "CxC 是我售卖无修正同人志数字版的地方！",
+  popup_cxc_message: "CxC 是我的主要赞助及数字内容销售平台！你可以直接在网站上购买我的无修正版作品及本本～",
   popup_shop_message: "这里是我的官方商店（仅配送至台湾）！商店不定期开启，如果没开欢迎过段时间再来！",
   popup_pillow_message: "我与 Cuddly Octopus 合作售卖 SFW 与 NSFW 抱枕。NSFW 版本需要联系他们的客服邮箱！",
   link_booth: "Booth（数字商品）",

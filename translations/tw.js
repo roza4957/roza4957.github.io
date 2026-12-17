@@ -1,7 +1,7 @@
 window.translationChunks = window.translationChunks || {};
 window.translationChunks.tw = {
   social_video: "直播/Podcast",
-  social_gallery: "作品集",
+  social_gallery: "R-18 作品",
   social_community: "社群",
   tag_line: "你可以叫我黑輪！<br>"
     + "我是居住在台灣的自由接案畫師🧋<br>"
@@ -194,8 +194,7 @@ window.translationChunks.tw = {
   popup_instagram_message: "Instagram 和多數主流社群一樣，只允許我張貼大量裁切/打碼的作品，但歡迎追蹤我！",
   popup_facebook_message: "Facebook 和多數主流社群一樣，只允許我張貼大量裁切/打碼的作品，但歡迎追蹤我！",
   popup_threads_message: "Threads 和多數主流社群一樣，只允許我張貼大量裁切/打碼的作品，但歡迎追蹤我！",
-  popup_misskey_message: "Misskey.io 是一個日本的、以創作者為主的平台，可發布打碼的色情作品。你需要聯邦帳號（Pawoo、Baraag 等）才能追蹤我。",
-  popup_baraag_message: "Baraag 是以色情創作者為主的平台，可發布未打碼的色情作品。你需要聯邦帳號（Pawoo、Misskey.io 等）才能追蹤我。",
+  popup_misskey_message: "Misskey.io 是一個日本的、以創作者為主的平台，可發布打碼的色情作品。你需要聯邦帳號（Pawoo、Misskey.art 等）才能追蹤我。",
   popup_twitch_message: "Twitch 是我直播繪圖過程與各種企劃/活動的地方！",
   popup_youtube_message: "YouTube 是我做 Podcast、遊戲、繪圖、音樂以及各種內容的地方！",
   popup_spotify_message: "Spotify 是你可以收聽我的 Podcast 的地方！",
@@ -203,10 +202,10 @@ window.translationChunks.tw = {
   popup_discord_message: "我的 Discord 伺服器是我最常和粉絲聊天互動的地方！歡迎加入！",
   popup_rocketchat_message: "Rocket.Chat 是我自架的瑟瑟聊天與贊助者驗證伺服器（無打碼作品）。",
   popup_pixiv_message: "Pixiv 是我發布新舊打碼作品的地方！",
-  popup_fanbox_message: "FANBOX 是我主要的贊助平台！加入即可取得無打碼版本作品！",
-  popup_fantia_message: "Fantia 是 FANBOX 的替代平台，如果你在付款上有問題可以使用。不過只能看到最新作品的打碼版本。",
+  popup_fanbox_message: "FANBOX 是我的另一個贊助平台！訂閱會員且加入贊助者專屬頻道即可取得無碼版本作品！",
+  popup_fantia_message: "Fantia 是 CxC 和 FANBOX 的替代平台，如果你在付款上有問題可以使用。不過只能看到最新作品的打碼版本。",
   popup_booth_message: "BOOTH 是我販售數位版本本和 VRChat 模型的地方！",
-  popup_cxc_message: "CxC 是我販售無碼數位版本本的地方！",
+  popup_cxc_message: "CxC 是我的主要贊助及數位內容販售平台！你可以直接在網站上購買我的無修正版的作品及本本～",
   popup_shop_message: "這裡是我的官方商店（僅配送到台灣）！商店不定期開放，如果碰壁歡迎過一陣子再來！",
   popup_pillow_message: "我和 Cuddly Octopus 合作販售一般向和色情向等身抱枕。色情版本需要寄信聯絡他們的客服！",
   link_booth: "Booth (數位商品)",
